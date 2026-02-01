@@ -66,7 +66,7 @@
     "keythereum": "1.2.0",
     "level": "8.0.1",
     "level-party": "5.1.1",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "luxon": "3.4.4",
     "merkletreejs": "0.3.11",
     "minimist": "1.2.8",

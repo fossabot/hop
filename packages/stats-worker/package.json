@@ -38,7 +38,7 @@
     "minimist": "1.2.6",
     "sqlite3": "5.1.7",
     "uuid": "8.3.2",
-    "lodash": "4.17.21"
+    "lodash": "4.17.23"
   },
   "devDependencies": {
     "@aws-sdk/types": "3.485.0",

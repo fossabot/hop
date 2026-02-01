@@ -52,7 +52,7 @@
     "events": "3.3.0",
     "fast-memoize": "2.5.2",
     "keccak256": "1.0.3",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "luxon": "3.4.4",
     "merkletreejs": "0.3.11",
     "numbro": "2.3.6",
